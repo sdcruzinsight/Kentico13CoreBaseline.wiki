@@ -1,0 +1,3 @@
+The Baseline site leverages the [XperienceCommunity.PageBuilderTagHelpers](https://github.com/wiredviews/xperience-page-builder-utilities) package to help render logic depending on various contexts, especially on the [_layout](https://github.com/HBSTech/Kentico13CoreBaseline/blob/9da8b990a82b0c570d4b0d0f304a5ab3905022c5/MVC/MVC/Views/Shared/_Layout.cshtml#L82), as well as in [some locations](https://github.com/HBSTech/Kentico13CoreBaseline/blob/9da8b990a82b0c570d4b0d0f304a5ab3905022c5/MVC/MVC/Features/Account/LogIn/LogIn.cshtml#L26) where the Page Builder Context may not be set.  
+
+Leverage these tag helper tags as needed.

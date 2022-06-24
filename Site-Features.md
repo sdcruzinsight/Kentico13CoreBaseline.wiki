@@ -1,0 +1,1 @@
+In the pages within this section, we will explore features in the baseline that will aid in building your website.  The goal was to incorporate all of the common features used in websites so you can focus on the customer's specific needs.

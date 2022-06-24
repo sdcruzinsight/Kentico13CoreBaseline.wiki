@@ -1,0 +1,1 @@
+The Baseline comes with a handful of default Repositories and Services, some of which power specific features and thus are limited in use for anything else, while others are useful in a wide variety of scenarios.  While we won't go into each method in detail, the Repositories and Services wiki's will give a summary of these tools and highlight important notes.

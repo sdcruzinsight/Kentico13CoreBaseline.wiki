@@ -1,0 +1,1 @@
+This section outlines basic design principles and patterns that were used for the Baseline, and why they were used.  These patterns may not be right for you or your company, so don't feel constrained to follow them all.

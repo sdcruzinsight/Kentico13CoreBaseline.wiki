@@ -1,0 +1,3 @@
+While most of the dependency injection is done through normal means of adding to the `ServiceCollection` ([shown here](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC/App_Start/StartupConfig.cs), as part of the [MVCCaching](https://github.com/KenticoDevTrev/MVCCaching) tool, any Interface that implements either `IRepository` or `IService` will automatically be added to the `ServiceCollection`.
+
+You only need the [MVCCaching.Base.Core](https://www.nuget.org/packages/MVCCaching.Base.Core/) package for these interfaces, the MVC.Models project already has this package.

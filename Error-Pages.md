@@ -1,0 +1,2 @@
+The Baseline has general [error handling](https://github.com/HBSTech/Kentico13CoreBaseline/tree/master/MVC/MVC/Features/HttpErrors) built-in.  However, there is a great NuGet package [XperienceStatusCodePages](https://github.com/BizStream/xperience-status-code-pages) that you may want to leverage.  To do so, you can simply follow the instructions on [this file](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC/Features/HttpErrors/XperienceStatusCodePages.cs) to enable it.
+

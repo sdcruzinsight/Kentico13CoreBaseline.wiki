@@ -1,0 +1,3 @@
+Since the Robots.txt doesn't change much, we have just included a [Robots.txt](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC/wwwroot/Robots.txt) file.
+
+It is not difficult to create a Kentico Xperience driven robots.txt however if you wish to do so.  Settings Key and a custom controller would suffice, or a custom page type that maps to a controller that renders out the output would also work.
